@@ -1,0 +1,6 @@
+{
+  "name": "Woodra Furniture",
+  "description": "Timeless South Indian Craftsmanship, Reimagined for Modern Living. Handcrafted solid teak and sheesham furniture from Madurai, Tamil Nadu with live custom styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
